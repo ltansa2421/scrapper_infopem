@@ -1,0 +1,25 @@
+# Media and Images
+foto_dpr/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Chrome binaries / Selenium drivers
+chrome-win64/
+chromedriver.exe
+
+# Output data
+excel/
+profil_dpr/
+*.xlsx
+*.csv
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
